@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hey, I'm Ash 👋
 
-<!--
-**ashcsc12-dotcom/ashcsc12-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Economics Graduate | Tech Enthusiast
 
-Here are some ideas to get you started:
+I enjoy working with data, exploring technology, and turning information into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Background in Economics
+- 📊 Interested in Data Analytics and Business Intelligence
+- 💻 Learning and working with Python and SQL
+- 🤖 Exploring AI and emerging technologies
+- 🚀 Focused on continuous learning and practical projects
+
+### 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy, Excel |
+| Visualization | Power BI, Matplotlib |
+| Databases | MySQL, MongoDB |
+| Version Control | Git, GitHub |
+
+### 🎯 Current Goals
+
+- Build practical data analytics projects
+- Improve Python and SQL skills
+- Develop interactive Power BI dashboards
+- Grow as a data analyst
+
+### 📌 Featured Interests
+
+Data Analytics • Business Intelligence • Artificial Intelligence • Technology
+
+---
+
+### 🌐 Connect With Me
+
+[GitHub](https://github.com/ashcsc12-dotcom)
+
+---
+
+*"Learning, building, and improving — one project at a time."* 🖤
