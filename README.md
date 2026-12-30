@@ -1,4 +1,4 @@
-# Hey, I'm Ash 👋
+# Hey, I'm Ashwin👋
 
 ### Aspiring Data Analyst | Economics Graduate | Tech Enthusiast
 
